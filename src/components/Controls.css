@@ -1,0 +1,43 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.control-btn {
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  color: #fff;
+}
+
+.control-btn.primary {
+  width: 64px;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.control-btn.primary:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+.control-btn.primary:active {
+  transform: scale(0.95);
+}
+
+.control-btn.secondary {
+  width: 44px;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #aaa;
+}
+
+.control-btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
